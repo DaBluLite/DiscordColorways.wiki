@@ -12,7 +12,7 @@ DiscordColorways is a set of non-customizable mini themes, that follow the stric
 * Basic knowledge on using that mod's Custom/Quick CSS features
 * Basic knowledge of `@import` placement in CSS files (Meaning **Always on top**)
 * [BetterDiscord - Optional] The corresponding plugin
-* [Vencord - Optional - Requires Vesktop] A **built** clone of the [DaBluLite/Vencord](https://github.com/DaBluLite/Vencord) repo, with the `dist` folder set as the default Vencord Location.
+* [Vencord - Optional - Userplugin] Basic knowledge of installing Userplugins for Vencord, as well as the [files](https://github.com/DaBluLite/DiscordColorways/tree/master/Vencord-Userplugin)
 
 # 3. What are the rules for contributing a Colorway?
 * Text must be readable on all areas
